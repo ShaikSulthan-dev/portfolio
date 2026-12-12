@@ -48,6 +48,14 @@ section{padding:80px 0 0}
 .tl time{font:12.5px var(--mono);color:var(--dim)}
 .tl h3{margin:2px 0 4px;font:600 18px var(--mono);letter-spacing:-.02em}
 .tl p{margin:0;color:var(--dim);max-width:62ch}
+.proof{display:grid;grid-template-columns:54px minmax(0,1fr) auto;align-items:center;gap:14px;max-width:620px;margin-top:16px;padding:8px 12px 8px 8px;border:1px solid var(--line);border-radius:9px;background:var(--panel);color:var(--text);transition:border-color .15s,transform .15s,box-shadow .15s}
+.proof:hover{border-color:var(--amber);transform:translateY(-2px);box-shadow:0 12px 30px -20px var(--glow)}
+.proof img{width:54px;height:72px;object-fit:cover;object-position:top;border:1px solid var(--line);border-radius:5px;background:var(--panel2)}
+.proof span{min-width:0}
+.proof strong,.proof small{display:block}
+.proof strong{font:600 14px var(--mono)}
+.proof small{margin-top:2px;color:var(--dim);font:12px var(--mono);overflow-wrap:anywhere}
+.proof b{font:500 12px var(--mono);color:var(--cyan)}
 .filters{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 20px}
 .filters button{font:500 13px var(--mono);background:none;color:var(--dim);border:1px solid var(--line);border-radius:99px;padding:6px 15px;cursor:pointer;transition:all .15s}
 .filters button:hover{color:var(--text)}
